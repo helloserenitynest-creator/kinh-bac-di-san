@@ -18,7 +18,7 @@
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--giay) url(img/giay.jpg) repeat;background-size:420px;color:var(--muc);font:400 16px/1.6 var(--sans);min-height:100%}
+body{margin:0;background:var(--giay) url(giay.jpg) repeat;background-size:420px;color:var(--muc);font:400 16px/1.6 var(--sans);min-height:100%}
 h1,h2,h3{font-family:var(--serif);font-weight:800;line-height:1.08;margin:0;text-wrap:balance}
 h1{font-size:clamp(2.5rem,10.5vw,5rem);letter-spacing:-.01em}
 h2{font-size:clamp(1.7rem,6vw,2.6rem)}
@@ -66,7 +66,7 @@ main.fullmap{padding-bottom:var(--nav-h);min-height:0}
 .tag{display:inline-block;padding:2px 10px;border:1.2px solid var(--muc);font-size:.82rem;font-weight:500;background:var(--giay)}
 
 /* khung ảnh giữ chỗ */
-.anh{position:relative;aspect-ratio:var(--r,4/5);background:var(--giay-sau) url(img/giay.jpg);background-blend-mode:multiply;background-size:300px;border:2px solid var(--muc);display:flex;flex-direction:column;justify-content:flex-end;padding:16px;overflow:hidden;margin:0}
+.anh{position:relative;aspect-ratio:var(--r,4/5);background:var(--giay-sau) url(giay.jpg);background-blend-mode:multiply;background-size:300px;border:2px solid var(--muc);display:flex;flex-direction:column;justify-content:flex-end;padding:16px;overflow:hidden;margin:0}
 .anh::after{content:"";position:absolute;inset:7px;border:1px solid var(--muc);opacity:.5;pointer-events:none}
 .anh .goc{position:absolute;top:0;left:0;width:36%;mix-blend-mode:multiply;opacity:.85;pointer-events:none}
 .anh .real{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
@@ -79,11 +79,11 @@ main.fullmap{padding-bottom:var(--nav-h);min-height:0}
 
 /* trang chủ */
 .hero{position:relative;padding:28px 0 8px;overflow:hidden}
-.hero::before{content:"";position:absolute;inset:0;background:url(img/hoatiet.jpg) right top/auto 130% no-repeat;opacity:.5;mix-blend-mode:multiply;pointer-events:none}
+.hero::before{content:"";position:absolute;inset:0;background:url(hoatiet.jpg) right top/auto 130% no-repeat;opacity:.5;mix-blend-mode:multiply;pointer-events:none}
 .hero .wrap{position:relative;display:grid;gap:26px}
 .hero .cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:22px}
 .hero h1{margin:6px 0 16px}
-.vien{height:56px;background:url(img/vien.jpg) repeat-x center/auto 100%;mix-blend-mode:multiply;margin:22px 0}
+.vien{height:56px;background:url(vien.jpg) repeat-x center/auto 100%;mix-blend-mode:multiply;margin:22px 0}
 .sec{padding:30px 0}
 .sec>.wrap>h2{margin-bottom:6px}
 .sec .sub{max-width:36em;margin-bottom:20px;color:var(--muc-nhat)}
@@ -92,7 +92,7 @@ main.fullmap{padding-bottom:var(--nav-h);min-height:0}
 .nhip img{width:80px;height:auto}
 .nhip .so{font-family:var(--serif);font-weight:800;font-size:2.2rem;line-height:1;display:block}
 .nhip .nd{font-size:.88rem;color:var(--muc-nhat);margin-top:6px}
-.dark{background:var(--cham-dam) url(img/hoatiet.jpg) right/cover;background-blend-mode:soft-light;color:var(--giay);padding:34px 0}
+.dark{background:var(--cham-dam) url(hoatiet.jpg) right/cover;background-blend-mode:soft-light;color:var(--giay);padding:34px 0}
 .dark h2{color:var(--giay)}
 .dark .sub{color:rgba(246,235,198,.8)}
 .dark .grid2{display:grid;gap:22px}
@@ -137,7 +137,7 @@ footer .wrap{display:grid;gap:8px}
 #v-ban-do .chip{background:transparent;color:var(--giay);border-color:rgba(246,235,198,.55)}
 #v-ban-do .chip[aria-pressed=true]{background:var(--giay);color:var(--muc);border-color:var(--giay)}
 .mwrap{position:relative;flex:1;min-height:0;display:flex}
-.mapbox{position:relative;flex:1;min-width:0;background:var(--cham-dam) url(img/hoatiet.jpg) center/cover;background-blend-mode:soft-light;touch-action:none;overflow:hidden}
+.mapbox{position:relative;flex:1;min-width:0;background:var(--cham-dam) url(hoatiet.jpg) center/cover;background-blend-mode:soft-light;touch-action:none;overflow:hidden}
 .mapsvg{width:100%;height:100%;display:block;touch-action:none;user-select:none;-webkit-user-select:none}
 .mapsvg .pin{cursor:pointer}
 .mapsvg .lab{font-family:var(--sans);font-weight:600;paint-order:stroke;stroke:var(--giay);stroke-linejoin:round;fill:var(--muc)}
@@ -314,7 +314,7 @@ const DS=[
 {ic:"ic-amthuc",n:"Ẩm thực Kinh Bắc",d:"Bánh phu thê Đình Bảng và nhiều món theo mùa. Danh sách đầy đủ sẽ bổ sung.",at:["dinhbang"]}
 ];
 /* ảnh thật: [tệp, vị trí lấy nét khi cắt] */
-const PHOTOS={dau:["img/p-dau.jpg","50% 50%"],buttha:["img/p-buttha.jpg","32% 50%"],phattich:["img/p-phattich.jpg","50% 40%"],dendo:["img/p-dendo.jpg","45% 50%"],dinhbang:["img/p-dinhbang.jpg","55% 50%"],tieu:["img/p-tieu.jpg","45% 50%"],phulang:["img/p-phulang.jpg","50% 55%"],dongho:["img/p-dongho.jpg","50% 50%"],lim:["img/p-lim.jpg","35% 40%"],diem:["img/p-diem.jpg","50% 45%"],tamphu:["img/p-tamphu.jpg","45% 50%"],daibi:["img/p-daibi.jpg","65% 55%"],phongkhe:["img/p-phongkhe.jpg","30% 40%"],lvt:["img/p-lvt.jpg","50% 55%"]};
+const PHOTOS={dau:["p-dau.jpg","50% 50%"],buttha:["p-buttha.jpg","32% 50%"],phattich:["p-phattich.jpg","50% 40%"],dendo:["p-dendo.jpg","45% 50%"],dinhbang:["p-dinhbang.jpg","55% 50%"],tieu:["p-tieu.jpg","45% 50%"],phulang:["p-phulang.jpg","50% 55%"],dongho:["p-dongho.jpg","50% 50%"],lim:["p-lim.jpg","35% 40%"],diem:["p-diem.jpg","50% 45%"],tamphu:["p-tamphu.jpg","45% 50%"],daibi:["p-daibi.jpg","65% 55%"],phongkhe:["p-phongkhe.jpg","30% 40%"],lvt:["p-lvt.jpg","50% 55%"]};
 
 /* ---------- tiện ích ---------- */
 const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
@@ -327,10 +327,10 @@ function photo(id,{r="4/5",nho=false,label,cap=false}={}){
   const p=BY[id]||{n:label||"",shot:""}; const src=PHOTOS[id];
   const gi=gocs[(id||"").length%3];
   if(src) return `<figure class="anh${nho?" nho":""} co" style="--r:${r}"><img class="real" src="${src[0]}" alt="${esc(p.n)}" loading="lazy" style="object-position:${src[1]}">${cap?`<figcaption class="cap">${esc(p.n)}, ${esc(p.a)}</figcaption>`:""}</figure>`;
-  return `<figure class="anh${nho?" nho":""}" style="--r:${r}" role="img" aria-label="Chỗ đặt ảnh ${esc(p.n)}"><img class="goc" src="img/${gi}.jpg" alt=""><span class="t">${esc(label||p.n)}</span><span class="h">Ảnh đặt tại đây. Hướng chụp: ${esc(p.shot||"")}</span></figure>`;
+  return `<figure class="anh${nho?" nho":""}" style="--r:${r}" role="img" aria-label="Chỗ đặt ảnh ${esc(p.n)}"><img class="goc" src="${gi}.jpg" alt=""><span class="t">${esc(label||p.n)}</span><span class="h">Ảnh đặt tại đây. Hướng chụp: ${esc(p.shot||"")}</span></figure>`;
 }
 const gmaps=p=>"https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(p.n+" "+p.a+" Bắc Ninh");
-const kindTag=p=>`<span class="kind"><img src="img/${KIND[p.k].pin}.png" alt="">${KIND[p.k].n}</span>`;
+const kindTag=p=>`<span class="kind"><img src="${KIND[p.k].pin}.png" alt="">${KIND[p.k].n}</span>`;
 
 /* ---------- bản đồ ---------- */
 const OUTLINE="130,200 260,90 430,110 560,120 680,160 705,300 645,385 605,470 565,560 575,690 510,775 380,800 260,750 170,700 150,560 190,440 150,330";
@@ -339,7 +339,7 @@ function MapView(host,o={}){
   const st={vb:{...full},ids:o.ids||P.map(p=>p.id),sel:o.sel||null,showRoute:o.route!==undefined?o.route:false,seq:o.seq||null,layers:new Set([1,2,3,4]),q:"",me:false};
   const svg=document.createElementNS(NS,"svg"); svg.setAttribute("class","mapsvg"); svg.setAttribute("role","group"); svg.setAttribute("aria-label","Bản đồ minh họa các điểm tham quan. Vị trí mang tính tương đối.");
   host.prepend(svg);
-  svg.innerHTML=`<defs><pattern id="gp${host.id||"m"}" width="260" height="260" patternUnits="userSpaceOnUse"><image href="img/giay.jpg" width="260" height="260"/></pattern></defs>
+  svg.innerHTML=`<defs><pattern id="gp${host.id||"m"}" width="260" height="260" patternUnits="userSpaceOnUse"><image href="giay.jpg" width="260" height="260"/></pattern></defs>
    <g id="base"><polygon points="${OUTLINE}" fill="#E9D7A0" stroke="#2B1912" stroke-width="3" stroke-linejoin="round" opacity=".25" transform="translate(6 8)"/>
    <polygon points="${OUTLINE}" fill="url(#gp${host.id||"m"})" stroke="#2B1912" stroke-width="3" stroke-linejoin="round"/>
    <path d="M60,405 C220,360 360,430 700,385" fill="none" stroke="#1F4E63" stroke-width="7" stroke-linecap="round" opacity=".55"/>
@@ -365,9 +365,9 @@ function MapView(host,o={}){
       const lab=showL?`<text class="lab" x="${p.x+w*.55}" y="${p.y-hh*.45}" font-size="${fs}" stroke-width="${3/kk}">${esc(p.n)}</text>`:"";
       const nIdx=st.seq?st.seq.indexOf(p.id):-1;
       const badge=nIdx>=0?`<g><circle cx="${p.x+w*.42}" cy="${p.y-hh*.95}" r="${11/kk}" fill="#8E2A1E" stroke="#F6EBC6" stroke-width="${2/kk}"/><text x="${p.x+w*.42}" y="${p.y-hh*.95+4.2/kk}" text-anchor="middle" font-size="${12/kk}" font-weight="700" fill="#F6EBC6" font-family="Alegreya,serif">${nIdx+1}</text></g>`:"";
-      h+=`<g class="pin" data-id="${p.id}" ${o.interactive||o.link?`tabindex="0" role="button" aria-label="${esc(p.n)}"`:""}>${isS?`<ellipse cx="${p.x}" cy="${p.y}" rx="${w*.4}" ry="${w*.14}" fill="#C79A2B" opacity=".8"/>`:""}<image href="img/${KIND[p.k].pin}.png" x="${p.x-w/2}" y="${p.y-hh}" width="${w}" height="${hh}"/>${badge}${lab}</g>`;
+      h+=`<g class="pin" data-id="${p.id}" ${o.interactive||o.link?`tabindex="0" role="button" aria-label="${esc(p.n)}"`:""}>${isS?`<ellipse cx="${p.x}" cy="${p.y}" rx="${w*.4}" ry="${w*.14}" fill="#C79A2B" opacity=".8"/>`:""}<image href="${KIND[p.k].pin}.png" x="${p.x-w/2}" y="${p.y-hh}" width="${w}" height="${hh}"/>${badge}${lab}</g>`;
     });
-    if(st.me){const w=pw*.9,hh=w*140/108,mx=330,my=640;h+=`<g><circle cx="${mx}" cy="${my}" r="${26/kk}" fill="#1F4E63" opacity=".18"/><image href="img/pin-vitri.png" x="${mx-w/2}" y="${my-hh}" width="${w}" height="${hh}"/></g>`}
+    if(st.me){const w=pw*.9,hh=w*140/108,mx=330,my=640;h+=`<g><circle cx="${mx}" cy="${my}" r="${26/kk}" fill="#1F4E63" opacity=".18"/><image href="pin-vitri.png" x="${mx-w/2}" y="${my-hh}" width="${w}" height="${hh}"/></g>`}
     gP.innerHTML=h;
     // tuyến
     let r="";
@@ -409,8 +409,8 @@ $("#bnav").innerHTML=NAV.map(n=>`<a href="#${n[0]}" data-k="${n[0]}"><svg viewBo
 $("#dnav").innerHTML=DNAV.map(n=>`<a href="#${n[0]}" data-k="${n[0]}">${n[1]}</a>`).join("");
 $("#savebtn").onclick=()=>location.hash="da-luu";
 
-function card(p){return `<a class="card" href="#diem-${p.id}">${photo(p.id,{r:"4/5"})}${p.f?`<img class="hh" src="img/hh-tincay.png" alt="Điểm đến tin cậy">`:""}<h3>${esc(p.n)}</h3><div class="meta">${esc(p.a)}</div>${kindTag(p)}</a>`}
-function empty(img,t,d,btn){return `<div class="trong"><img src="img/${img}.jpg" alt=""><h3>${t}</h3><p class="muted">${d}</p>${btn||""}</div>`}
+function card(p){return `<a class="card" href="#diem-${p.id}">${photo(p.id,{r:"4/5"})}${p.f?`<img class="hh" src="hh-tincay.png" alt="Điểm đến tin cậy">`:""}<h3>${esc(p.n)}</h3><div class="meta">${esc(p.a)}</div>${kindTag(p)}</a>`}
+function empty(img,t,d,btn){return `<div class="trong"><img src="${img}.jpg" alt=""><h3>${t}</h3><p class="muted">${d}</p>${btn||""}</div>`}
 function saveBtn(id,cls="btn alt sm"){const on=saved.has(id);return `<button class="${cls}" data-save="${id}" aria-pressed="${on}">${on?"Đã lưu":"Lưu"}</button>`}
 
 const V={};
@@ -424,24 +424,24 @@ V.home=()=>{
  </div></section>
  <div class="vien" aria-hidden="true"></div>
  <section class="sec"><div class="wrap"><h2>Cái nôi di sản</h2><p class="sub">Ba cột mốc làm nên vùng đất này. Số liệu tính đến tháng 3/2026.</p>
-  <div class="nhip"><div class="o"><img src="img/ic-dinhchua.png" alt=""><div><span class="so">1.455</span><div>Di tích đã xếp hạng</div><div class="nd">10 quốc gia đặc biệt, 292 quốc gia, 1.117 cấp tỉnh, trên gần 4.000 di tích toàn tỉnh</div></div></div>
-  <div class="o"><img src="img/ic-dencu.png" alt=""><div><span class="so">25</span><div>Bảo vật quốc gia</div><div class="nd">Gồm cả nhóm bảo vật. 2 điểm thuộc Di sản thế giới: chùa Bổ Đà, chùa Vĩnh Nghiêm</div></div></div>
-  <div class="o"><img src="img/ic-quanho.png" alt=""><div><span class="so">8</span><div>Di sản UNESCO ghi danh</div><div class="nd">Quan họ ghi danh 2009, nay có 260 làng Quan họ thực hành</div></div></div></div></div></section>
+  <div class="nhip"><div class="o"><img src="ic-dinhchua.png" alt=""><div><span class="so">1.455</span><div>Di tích đã xếp hạng</div><div class="nd">10 quốc gia đặc biệt, 292 quốc gia, 1.117 cấp tỉnh, trên gần 4.000 di tích toàn tỉnh</div></div></div>
+  <div class="o"><img src="ic-dencu.png" alt=""><div><span class="so">25</span><div>Bảo vật quốc gia</div><div class="nd">Gồm cả nhóm bảo vật. 2 điểm thuộc Di sản thế giới: chùa Bổ Đà, chùa Vĩnh Nghiêm</div></div></div>
+  <div class="o"><img src="ic-quanho.png" alt=""><div><span class="so">8</span><div>Di sản UNESCO ghi danh</div><div class="nd">Quan họ ghi danh 2009, nay có 260 làng Quan họ thực hành</div></div></div></div></div></section>
  <section class="dark"><div class="wrap grid2"><div><h2>Mỗi chấm là một nơi để đi</h2><p class="sub">Chạm vào bản đồ để xem ảnh, hoạt động nổi bật và đường đi tới từng điểm.</p><a class="btn" href="#ban-do" style="border-color:var(--giay);box-shadow:4px 4px 0 var(--hoe)">Mở bản đồ di sản</a></div>
   <div class="mini" id="miniMap"><a class="cover" href="#ban-do" aria-label="Mở bản đồ di sản"></a></div></div></section>
  <section class="sec"><div class="wrap"><h2>Hành trình gợi ý</h2><p class="sub">Chọn theo thời gian bạn có.</p><div class="hnav"><button class="btn alt sm" data-hs="-1" aria-label="Trước">Trước</button><button class="btn alt sm" data-hs="1" aria-label="Sau">Sau</button></div></div>
   <div class="hs" id="hs">${HT.map(h=>`<a class="hcard" href="#ht-${h.id}">${photo(h.stops[0],{r:"16/9",nho:true,label:h.n})}<h3>${h.n}</h3><div class="meta">${h.t}, ${h.stops.length} điểm</div></a>`).join("")}</div></section>
  <section class="sec"><div class="wrap"><h2>Lễ hội sắp tới</h2><p class="sub">Ngày theo âm lịch: số lớn là ngày/tháng.</p><div class="lh">${LH.filter(l=>l.hot).map(lhCard).join("")}</div><p style="margin-top:14px"><a href="#le-hoi" style="font-weight:600">Xem toàn bộ lịch lễ hội</a></p></div></section>
  <div class="vien" aria-hidden="true"></div>
- <section class="sec"><div class="wrap"><h2>Di sản phi vật thể</h2><p class="sub">Những điều chỉ có ở Kinh Bắc.</p><div class="dsan">${DS.map(d=>`<a href="#di-san"><img src="img/${d.ic}.png" alt="">${d.n}</a>`).join("")}</div></div></section>
+ <section class="sec"><div class="wrap"><h2>Di sản phi vật thể</h2><p class="sub">Những điều chỉ có ở Kinh Bắc.</p><div class="dsan">${DS.map(d=>`<a href="#di-san"><img src="${d.ic}.png" alt="">${d.n}</a>`).join("")}</div></div></section>
  <section class="sec"><div class="wrap"><h2>Hộ chiếu Bắc Ninh</h2><p class="sub">Quét mã tại mỗi điểm để thu tem. Chạm vào tem để thử.</p>${stampGrid(6)}</div></section>
  ${foot()}`;
 };
-function stampGrid(n){return `<div class="tems">${TEM.slice(0,n).map((t,i)=>{const on=stamps.has(i);return `<button data-tem="${i}" aria-pressed="${on}" aria-label="Tem ${t}, ${on?"đã thu":"chưa thu"}"><img src="img/tem-${String(i+1).padStart(2,"0")}-${on?"on":"off"}.png" alt=""><span class="nm">${t}</span></button>`}).join("")}</div>`}
+function stampGrid(n){return `<div class="tems">${TEM.slice(0,n).map((t,i)=>{const on=stamps.has(i);return `<button data-tem="${i}" aria-pressed="${on}" aria-label="Tem ${t}, ${on?"đã thu":"chưa thu"}"><img src="tem-${String(i+1).padStart(2,"0")}-${on?"on":"off"}.png" alt=""><span class="nm">${t}</span></button>`}).join("")}</div>`}
 const foot=()=>`<div class="vien" aria-hidden="true"></div><footer><div class="wrap"><strong style="font-family:var(--serif);font-size:1.2rem">Kinh Bắc</strong><span>Trang du lịch của Bắc Ninh. Giờ mở cửa và giá vé là dữ liệu mẫu, sẽ được cập nhật. Số liệu di sản: Thể thao & Văn hóa (3/2026), VietnamPlus, Nhân Dân.</span></div></footer>`;
 
 V.map=()=>`<div class="mbar"><input id="q" type="search" placeholder="Tìm điểm" aria-label="Tìm điểm tham quan"><div class="seg" role="group" aria-label="Kiểu xem"><button data-view="map" aria-pressed="true">Bản đồ</button><button data-view="list" aria-pressed="false">Danh sách</button></div></div>
- <div class="chips" id="layers">${[1,2,3,4].map(k=>`<button class="chip" data-layer="${k}" aria-pressed="true"><img src="img/${KIND[k].pin}.png" alt="">${KIND[k].n}</button>`).join("")}<button class="chip" id="rtBtn" aria-pressed="false"><img src="img/pin-tamlinh.png" alt="">Tuyến tâm linh</button></div>
+ <div class="chips" id="layers">${[1,2,3,4].map(k=>`<button class="chip" data-layer="${k}" aria-pressed="true"><img src="${KIND[k].pin}.png" alt="">${KIND[k].n}</button>`).join("")}<button class="chip" id="rtBtn" aria-pressed="false"><img src="pin-tamlinh.png" alt="">Tuyến tâm linh</button></div>
  <div class="mwrap" id="mw"><div class="mapbox" id="mapbox"><div class="hint" id="hint">Phóng to để tách các điểm gần nhau</div>
   <div class="ctl"><button id="zin" aria-label="Phóng to">+</button><button id="zout" aria-label="Thu nhỏ">−</button><button id="zme" class="wide" aria-pressed="false">Gần tôi</button></div>
   <aside class="sheet" id="sheet" aria-live="polite"></aside></div>
@@ -484,7 +484,7 @@ function initMap(){
 
 V.dest=()=>`<section class="wrap ph"><h1>Điểm đến</h1><p class="lead">Chùa, đền, đình, làng nghề và nơi nghỉ. Lọc theo loại điểm.</p>
  <div class="search"><input id="dq" type="search" placeholder="Tìm điểm đến" aria-label="Tìm điểm đến"></div></section>
- <div class="chips" id="dl"><button class="chip" data-k="0" aria-pressed="true">Tất cả</button>${[1,2,3,4].map(k=>`<button class="chip" data-k="${k}" aria-pressed="false"><img src="img/${KIND[k].pin}.png" alt="">${KIND[k].n}</button>`).join("")}</div>
+ <div class="chips" id="dl"><button class="chip" data-k="0" aria-pressed="true">Tất cả</button>${[1,2,3,4].map(k=>`<button class="chip" data-k="${k}" aria-pressed="false"><img src="${KIND[k].pin}.png" alt="">${KIND[k].n}</button>`).join("")}</div>
  <div class="wrap" style="padding-top:12px"><div class="grid" id="dg"></div></div>${foot()}`;
 function initDest(){let k=0,q="";const g=$("#dg");
  const draw=()=>{const L=P.filter(p=>(!k||p.k===k)&&(!q||(p.n+" "+p.a).toLowerCase().includes(q))); g.outerHTML=`<div class="grid" id="dg">${L.length?L.map(card).join(""):""}</div>`; if(!L.length) $("#dg").style.display="block", $("#dg").innerHTML=empty("es-khongcoketqua","Không tìm thấy điểm nào","Thử bớt từ khóa hoặc chọn loại khác.")};
@@ -495,7 +495,7 @@ V.detail=id=>{const p=BY[id]; if(!p) return V.dest();
  const near=P.filter(x=>x.id!==id).map(x=>({x,d:Math.hypot(x.x-p.x,x.y-p.y)})).sort((a,b)=>a.d-b.d).slice(0,3).map(o=>o.x);
  const tours=HT.filter(h=>h.stops.includes(id));
  return `<section class="wrap dt-hero">${photo(id,{r:"4/5",cap:true})}<div><div class="muted" style="font-size:.95rem">${esc(p.a)}</div><h1>${esc(p.n)}</h1><p class="lead" style="margin-top:14px">${esc(p.s)}</p>
-  <div style="margin-top:12px">${kindTag(p)}${p.f?` <img src="img/hh-tincay.png" alt="Điểm đến tin cậy" style="width:46px;vertical-align:middle;margin-left:8px">`:""}</div>
+  <div style="margin-top:12px">${kindTag(p)}${p.f?` <img src="hh-tincay.png" alt="Điểm đến tin cậy" style="width:46px;vertical-align:middle;margin-left:8px">`:""}</div>
   <div class="cta" style="display:flex;flex-wrap:wrap;gap:12px;margin-top:20px"><a class="btn" href="${gmaps(p)}" target="_blank" rel="noopener">Chỉ đường</a>${saveBtn(id,"btn alt")}<a class="btn alt" href="#ban-do" data-pick="${id}">Xem trên bản đồ</a></div></div></section>
   <div class="vien" aria-hidden="true"></div>
   <section class="wrap cols"><div><h2>Hoạt động nổi bật</h2><ul class="acts" style="margin-top:12px;font-size:1.05rem;gap:8px">${p.act.map(a=>`<li>${esc(a)}</li>`).join("")}</ul>
@@ -505,9 +505,9 @@ V.detail=id=>{const p=BY[id]; if(!p) return V.dest();
   <section class="sec"><div class="wrap"><h2>Điểm gần đây</h2><div class="grid" style="margin-top:16px">${near.map(card).join("")}</div></div></section>${foot()}`};
 
 V.ds=()=>`<section class="wrap ph"><h1>Di sản phi vật thể</h1><p class="lead">Những điều sống trong tiếng hát, bàn tay và lễ hội. Mỗi mục chỉ tới nơi bạn có thể trải nghiệm.</p></section>
- <div class="wrap" style="padding-top:18px"><div class="dsx">${DS.map(d=>`<article><img src="img/${d.ic}.png" alt=""><div><h3>${d.n}</h3><p>${d.d}</p><div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px">${d.at.map(i=>`<a class="tag" href="#diem-${i}">${BY[i].n}</a>`).join("")}</div></div></article>`).join("")}</div>
- <h2 style="margin:34px 0 14px">Di sản vật thể</h2><div class="dsx"><article><img src="img/ic-dinhchua.png" alt=""><div><h3>Đình, chùa</h3><p>Hàng nghìn di tích đã xếp hạng, từ chùa cổ thời Lý đến đình làng.</p><a class="tag" href="#diem-den" style="margin-top:10px">Xem các điểm đến</a></div></article>
- <article><img src="img/ic-dencu.png" alt=""><div><h3>Đền cổ</h3><p>Nơi thờ các vị vua, danh nhân và anh hùng của vùng đất.</p><a class="tag" href="#diem-den" style="margin-top:10px">Xem các điểm đến</a></div></article></div></div>${foot()}`;
+ <div class="wrap" style="padding-top:18px"><div class="dsx">${DS.map(d=>`<article><img src="${d.ic}.png" alt=""><div><h3>${d.n}</h3><p>${d.d}</p><div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px">${d.at.map(i=>`<a class="tag" href="#diem-${i}">${BY[i].n}</a>`).join("")}</div></div></article>`).join("")}</div>
+ <h2 style="margin:34px 0 14px">Di sản vật thể</h2><div class="dsx"><article><img src="ic-dinhchua.png" alt=""><div><h3>Đình, chùa</h3><p>Hàng nghìn di tích đã xếp hạng, từ chùa cổ thời Lý đến đình làng.</p><a class="tag" href="#diem-den" style="margin-top:10px">Xem các điểm đến</a></div></article>
+ <article><img src="ic-dencu.png" alt=""><div><h3>Đền cổ</h3><p>Nơi thờ các vị vua, danh nhân và anh hùng của vùng đất.</p><a class="tag" href="#diem-den" style="margin-top:10px">Xem các điểm đến</a></div></article></div></div>${foot()}`;
 
 V.ht=()=>`<section class="wrap ph"><h1>Hành trình gợi ý</h1><p class="lead">Chọn theo thời gian bạn có. Mỗi hành trình vẽ sẵn tuyến trên bản đồ.</p></section>
  <div class="chips" id="hf" style="margin-top:14px"><button class="chip" data-f="" aria-pressed="true">Tất cả</button>${["Nửa ngày","1 ngày","2 ngày","Cuối tuần"].map(t=>`<button class="chip" data-f="${t}" aria-pressed="false">${t}</button>`).join("")}</div>
@@ -539,7 +539,7 @@ const FOOD={
  an:[["ic-amthuc","Bánh phu thê Đình Bảng","Đặc sản của làng Đình Bảng, hợp làm quà."],["ic-amthuc","Món theo mùa","Vải thiều Lục Ngạn vào mùa hè và nhiều món khác. Danh sách sẽ bổ sung."]],
  o:[["pin-nghiduong","Nghỉ dưỡng và sinh thái","Khu nghỉ gần rừng, hồ và vườn, hợp đi cuối tuần."],["pin-disan","Homestay làng nghề","Ở lại trong làng để xem nghề từ sáng sớm."],["pin-mice","Khách sạn đô thị","Gần trung tâm, thuận tiện cho khách công tác và hội nghị."]],
  di:[["pin-tamlinh","Tàu 5 cửa ô","Tàu đi từ Hà Nội đến Từ Sơn, nối với các điểm di sản quanh Từ Sơn. Giờ chạy sẽ cập nhật."],["pin-vitri","Xe đưa đón theo tuyến","Điểm đón cố định tại ga và điểm tập trung. Thông tin chi tiết sẽ cập nhật."]]};
-function initFood(){const draw=t=>{$("#fb").innerHTML=`<div class="dsx">${FOOD[t].map(r=>`<article><img src="img/${r[0]}.png" alt=""><div><h3>${r[1]}</h3><p>${r[2]}</p></div></article>`).join("")}</div>`}; draw("an");
+function initFood(){const draw=t=>{$("#fb").innerHTML=`<div class="dsx">${FOOD[t].map(r=>`<article><img src="${r[0]}.png" alt=""><div><h3>${r[1]}</h3><p>${r[2]}</p></div></article>`).join("")}</div>`}; draw("an");
  $("#ft").onclick=e=>{const b=e.target.closest("button"); if(!b) return; $$("#ft button").forEach(x=>x.setAttribute("aria-pressed",x===b)); draw(b.dataset.t)}}
 
 V.more=()=>`<section class="wrap ph"><h1>Thêm</h1></section><div class="wrap" style="padding-top:14px"><div class="lh" style="grid-template-columns:1fr">${[["diem-den","Điểm đến","Danh sách và bộ lọc"],["di-san","Di sản phi vật thể","Quan họ, nghề, hội làng"],["an-o-di","Ăn, ở, đi lại","Đặc sản, lưu trú, cách đi"],["da-luu","Điểm đã lưu","Các điểm bạn đã chọn"],["trang-thai","Các trạng thái giao diện","Ngoại tuyến, không có kết quả, đang tải"]].map(r=>`<a href="#${r[0]}" style="grid-template-columns:1fr"><div><h3>${r[1]}</h3><div class="muted" style="font-size:.9rem">${r[2]}</div></div></a>`).join("")}</div></div>${foot()}`;
@@ -574,7 +574,7 @@ function route(){
 }
 document.addEventListener("click",e=>{
   const sv=e.target.closest("[data-save]"); if(sv){const id=sv.dataset.save; saved.has(id)?saved.delete(id):saved.add(id); persist(); $$(`[data-save="${id}"]`).forEach(b=>{const on=saved.has(id); b.setAttribute("aria-pressed",on); b.textContent=on?"Đã lưu":"Lưu"}); return}
-  const tm=e.target.closest("[data-tem]"); if(tm){const i=+tm.dataset.tem; stamps.has(i)?stamps.delete(i):stamps.add(i); persist(); const on=stamps.has(i); tm.setAttribute("aria-pressed",on); tm.querySelector("img").src=`img/tem-${String(i+1).padStart(2,"0")}-${on?"on":"off"}.png`; tm.setAttribute("aria-label",`Tem ${TEM[i]}, ${on?"đã thu":"chưa thu"}`)}
+  const tm=e.target.closest("[data-tem]"); if(tm){const i=+tm.dataset.tem; stamps.has(i)?stamps.delete(i):stamps.add(i); persist(); const on=stamps.has(i); tm.setAttribute("aria-pressed",on); tm.querySelector("img").src=`tem-${String(i+1).padStart(2,"0")}-${on?"on":"off"}.png`; tm.setAttribute("aria-label",`Tem ${TEM[i]}, ${on?"đã thu":"chưa thu"}`)}
 });
 window.addEventListener("hashchange",route);
 const off=()=>$("#offline").classList.toggle("on",!navigator.onLine); window.addEventListener("online",off); window.addEventListener("offline",off); off();
